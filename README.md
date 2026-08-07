@@ -36,7 +36,7 @@ en tiempo real, y guarda los resultados como archivos `.npz`.
 ## Instalación
 
 ```bash
-git clone <URL-DE-TU-REPOSITORIO>
+git clone https://github.com/brensol/cptclock-freqsweep.git
 cd PAGINA
 python3 -m venv venv
 source venv/bin/activate      # En Windows: venv\Scripts\activate
@@ -71,9 +71,3 @@ tiempo real.
 > ⚠️ Esta aplicación necesita el hardware físico conectado (Red Pitaya, SR620,
 > fuente ODP) para funcionar: no es una página estática y no puede alojarse
 > mediante GitHub Pages, solo el código puede compartirse/versionarse aquí.
-
-## Datos
-
-Las carpetas `datos/`, `datos_nuevabobina/`, `sistema_nuevo/` y las fechas
-(`2026_05_22/`, `2026_06_18/`, etc.) contienen resultados de barridos ya
-ejecutados, guardados como archivos `.npz`.
