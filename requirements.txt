@@ -1,0 +1,7 @@
+flask>=2.0.0
+flask-cors>=3.0.0
+pyvisa>=1.12.0
+pyserial>=3.5
+numpy>=1.19.0
+tqdm>=4.62.0
+matplotlib>=3.3.0
