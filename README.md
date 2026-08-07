@@ -28,7 +28,6 @@ en tiempo real, y guarda los resultados como archivos `.npz`.
 │       └── index.html     # Interfaz web
 ├── requirements.txt
 ├── run.sh                 # Script para crear el entorno e iniciar la app
-└── datos*, sistema_nuevo, 2026*/   # Datos de barridos ya realizados (.npz)
 ```
 
 ## Requisitos
