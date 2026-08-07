@@ -10,6 +10,10 @@ campo/polarización en un experimento de óptica atómica, usando:
 La interfaz web permite iniciar/detener barridos, ver el progreso y los datos
 en tiempo real, y guarda los resultados como archivos `.npz`.
 
+## Autores
+- **Brenda Alderete** - brendaalderete24@gmail.com
+- **Sol Berns** - solberns09@gmail.com
+
 ## Estructura del proyecto
 
 ```
